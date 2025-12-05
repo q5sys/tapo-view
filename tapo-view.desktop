@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Tapo View
+Comment=Qt6 application for viewing and recording four RTSP camera streams
+GenericName=Camera Viewer
+Exec=tapo-view
+Icon=tapo-view
+Terminal=false
+Type=Application
+Categories=AudioVideo;Video;Multimedia;Security;
+Keywords=camera;rtsp;surveillance;video;stream;recording;tapo;
+StartupNotify=true
+StartupWMClass=tapo-view
